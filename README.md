@@ -1,3 +1,11 @@
+> **Este repositório foi incorporado ao repositório de ferramentas
+> administrativas do TERRANOVA.**
+>
+> O desenvolvimento continuará em:
+> https://github.com/labbces/terrranova_cluster
+>
+> Os scripts encontram-se no diretório `qstat_html/`.
+> 
 # qstat_html
 Produce stats from SGE's QSTAT in HTML
  
